@@ -1,0 +1,128 @@
+#: locale=en
+
+## Action
+
+### URL
+PopupWebFrameBehaviour_275897A4_31D4_AF8A_41C6_679A08E893AB.url = https://miespacio.umng.edu.co/
+PopupWebFrameBehaviour_61D803B9_452B_E4AA_41B7_334B9D8EB71A.url = https://miespacio.umng.edu.co/
+PopupWebFrameBehaviour_5E35F559_45DE_6DEA_41C5_CB0E25EDE573.url = https://miespacio.umng.edu.co/
+PopupWebFrameBehaviour_27441815_31D7_E08A_41A4_D21254DF5B53.url = https://miespacio.umng.edu.co/
+PopupWebFrameBehaviour_246EE7DD_31D7_AFBA_4111_A04CCBAEC6C8.url = https://miespacio.umng.edu.co/
+PopupWebFrameBehaviour_249FAD25_31D4_A08B_41C2_788A777E6637.url = https://miespacio.umng.edu.co/
+WebFrame_E6047375_7041_9229_41CE_31CD92CABAE6_mobile.url = https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d497.06258673588303!2d-74.0427803!3d4.6826895!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9beb93ad8c3f%3A0xdf2f2bf92265d7c!2sBLOQUE%20A%20ADMINISTRATIVO!5e0!3m2!1ses-419!2sco!4v1795797394238!5m2!1ses-419!2sco
+WebFrame_E6047375_7041_9229_41CE_31CD92CABAE6.url = https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d497.06258673588303!2d-74.0427803!3d4.6826895!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9beb93ad8c3f%3A0xdf2f2bf92265d7c!2sBLOQUE%20A%20ADMINISTRATIVO!5e0!3m2!1ses-419!2sco!4v1795797394238!5m2!1ses-419!2sco
+
+## Hotspot
+
+### Text
+HotspotPanoramaOverlayTextImage_27FE136B_31F4_E09E_41B1_D39DFC5D2403.text = Estas aulas están diseñadas para el estudio y trabajo colaborativo, con capacidad para 20 a 25 personas cada una. Puedes reservarlas individualmente o combinar A102 y A103 para contar con un espacio de mayor capacidad.
+HotspotPanoramaOverlayTextImage_2481684A_31F4_609E_41BD_CAADF6EE5EDB.text = Las cabinas de estudio inteligentes son espacios para reuniones y actividades academicas en grupos pequeños. tienen capacidad para 1 o dos personas
+HotspotPanoramaOverlayTextImage_2967E0B6_324B_A1F6_41A2_29DAF0357828.text = Los Scale Ups son espacios diseñados para el encuentro, el aprendizaje y el trabajo colaborativo. Aquí podrás reunirte con tus compañeros de estudio y hacer uso de cabinas inteligentes y aulas, que puedes reservar a través de miespacio.umng.edu.co
+
+## Media
+
+### Image
+imlevel_2C6EF191_324B_A38B_419E_7FF7448AB284.url = media/panorama_48AF893B_44DA_25AE_41CA_CE359FDCF817_HS_5loopgcp_en.webp
+imlevel_24CBAF9E_31F4_5FB9_41C3_EF055AFF5FA7.url = media/panorama_48AFA203_44DA_275E_41B6_3D8DA776A430_HS_d3xrx696_en.webp
+imlevel_2F3E60B3_324B_A18E_41C2_FAD0D5FEADC5.url = media/panorama_53A29ABC_455D_E4AA_41C3_4A2DDFC1F010_HS_j5ad7i4u_en.webp
+
+### Title
+panorama_53A29ABC_455D_E4AA_41C3_4A2DDFC1F010.label = ScaleUp_0
+panorama_48AFA203_44DA_275E_41B6_3D8DA776A430.label = ScaleUp_1
+panorama_48AEB74A_44DA_EDEE_41CA_7189A7583AD0.label = ScaleUp_101_1
+panorama_48AEAECA_44DA_FCEE_41B0_F8F6346A18EC.label = ScaleUp_101_2
+panorama_48AE85A1_44DA_ED5B_41C9_B38EB1551442.label = ScaleUp_101_3
+panorama_48AEAC94_44DA_E37A_4191_5941A0F98525.label = ScaleUp_101_4
+panorama_48AF93AE_44DA_24A6_41C7_EE29792766E9.label = ScaleUp_101_5
+panorama_49391C5D_44DA_23EA_41B2_82673813C9E1.label = ScaleUp_102_1
+panorama_48A22514_44DA_6D7A_41A9_226D7797BD50.label = ScaleUp_102_2
+panorama_48AE9D09_44DA_7D6A_41C3_F8E3788941B0.label = ScaleUp_102_3
+panorama_48AE6462_44DA_63DE_41AE_759D5F91DA10.label = ScaleUp_102_4
+panorama_48AE4B8B_44DA_656F_41AB_4D0B7C703F4F.label = ScaleUp_102_5
+panorama_48AE22C4_44DA_24DA_41CB_63A8C5B0CF87.label = ScaleUp_103_1
+panorama_48AEF9E1_44DA_24DB_41D1_0B508DAA5C26.label = ScaleUp_103_2
+panorama_48AED1B1_44DA_24BB_41C1_2690A544F7CB.label = ScaleUp_103_3
+panorama_48AEE95C_44DA_25E9_41D1_0E3890E427DD.label = ScaleUp_103_4
+panorama_48AEC054_44DA_E3FA_4172_E29F311C6BDE.label = ScaleUp_103_5
+panorama_48AF893B_44DA_25AE_41CA_CE359FDCF817.label = ScaleUp_2
+panorama_48AFE074_44DA_63B9_41C4_44A586B54DB6.label = ScaleUp_3
+panorama_48AF9837_44DA_63A7_41CC_0492CF09F293.label = ScaleUp_4
+panorama_48AFD653_44DA_6FFE_41C3_3F0C298846EB.label = ScaleUp_6
+
+## Skin
+
+### Dropdown
+DropDown_05783A1F_3AA3_A1D2_41A6_E88282E5373B.label = AMENITIES
+DropDown_0561BA16_3AA3_A1D2_41C7_FDA0B6E9EE29.label = RECEPTION
+DropDown_05784A29_3AA3_A1FE_41B1_E2305F2F53BE.label = RESTAURANTS
+DropDown_05789A1B_3AA3_A1D2_41CC_002739F0C312.label = ROOMS
+DropDown_057BFA20_3AA3_A1EE_41A9_8EE569D894A7.label = SPORTS AREA
+DropDown_057B3A27_3AA3_A1F2_41C0_6BB995D79A09.label = SWIMMING POOL
+
+### Image
+Image_04A4DB5E_1DF7_281F_41BC_C65413445440.url = skin/Image_04A4DB5E_1DF7_281F_41BC_C65413445440_en.png
+Image_04A4DB5E_1DF7_281F_41BC_C65413445440_mobile.url = skin/Image_04A4DB5E_1DF7_281F_41BC_C65413445440_mobile_en.png
+Image_04A61B5F_1DF7_281D_41B7_F87A6C9BF1FB.url = skin/Image_04A61B5F_1DF7_281D_41B7_F87A6C9BF1FB_en.png
+Image_04A61B5F_1DF7_281D_41B7_F87A6C9BF1FB_mobile.url = skin/Image_04A61B5F_1DF7_281D_41B7_F87A6C9BF1FB_mobile_en.png
+Image_04A6FB60_1DF7_2823_41BD_C3AB92E0958E.url = skin/Image_04A6FB60_1DF7_2823_41BD_C3AB92E0958E_en.png
+Image_04A6FB60_1DF7_2823_41BD_C3AB92E0958E_mobile.url = skin/Image_04A6FB60_1DF7_2823_41BD_C3AB92E0958E_mobile_en.png
+Image_05314BAF_3AA1_A6F2_41CB_86A11240FA50_mobile.url = skin/Image_05314BAF_3AA1_A6F2_41CB_86A11240FA50_mobile_en.png
+Image_0C0B2794_1D6C_8F1B_418D_67CACE052687.url = skin/Image_0C0B2794_1D6C_8F1B_418D_67CACE052687_en.png
+Image_0C0B2794_1D6C_8F1B_418D_67CACE052687_mobile.url = skin/Image_0C0B2794_1D6C_8F1B_418D_67CACE052687_mobile_en.png
+Image_0DC02E5A_1D6C_810F_41B6_C12E94BF7DB9.url = skin/Image_0DC02E5A_1D6C_810F_41B6_C12E94BF7DB9_en.png
+Image_0DC02E5A_1D6C_810F_41B6_C12E94BF7DB9_mobile.url = skin/Image_0DC02E5A_1D6C_810F_41B6_C12E94BF7DB9_mobile_en.png
+Image_0DF4D5BA_1D6C_830F_41B6_08265CCA371B.url = skin/Image_0DF4D5BA_1D6C_830F_41B6_08265CCA371B_en.png
+Image_0DF4D5BA_1D6C_830F_41B6_08265CCA371B_mobile.url = skin/Image_0DF4D5BA_1D6C_830F_41B6_08265CCA371B_mobile_en.png
+Image_A0891C01_B130_677E_41AD_DE5FAA404133.url = skin/Image_A0891C01_B130_677E_41AD_DE5FAA404133_en.png
+
+### Label
+Label_04A61B5F_1DF7_281D_41A5_14A7894A862D_mobile.text = 1
+Label_0C0B7796_1D6C_8F07_41B2_3353F44B746C_mobile.text = 1
+Label_0C0B7796_1D6C_8F07_41B2_3353F44B746C.text = 1
+Label_04A61B5F_1DF7_281D_41A5_14A7894A862D.text = 1
+Label_04A62B5F_1DF7_281D_41A8_5B238CC0E307.text = 2
+Label_0DC7AE5B_1D6C_810D_41B7_F9F119B7976A_mobile.text = 2
+Label_04A62B5F_1DF7_281D_41A8_5B238CC0E307_mobile.text = 2
+Label_0DC7AE5B_1D6C_810D_41B7_F9F119B7976A.text = 2
+Label_0DCA55BA_1D6C_830F_41B2_042C70E23590_mobile.text = 3
+Label_0DCA55BA_1D6C_830F_41B2_042C70E23590.text = 3
+Label_04A10B60_1DF7_2823_41A7_49A224415ED2_mobile.text = 3
+Label_04A10B60_1DF7_2823_41A7_49A224415ED2.text = 3
+Label_9DB2C8DC_82A3_4630_41D8_C4D01F94F396.text = ESPACIO ACTUAL
+Label_A4EFBEFA_B1BD_3A75_41E4_465BE1A49A6C.text = EXPLORA  •  DESCUBRE  •  RESERVA
+Label_9F29BA26_82A3_5A13_4191_090443C417A9.text = EXPLORA  •  DESCUBRE  •  RESERVA
+Label_0E9CEE5D_36F3_E64E_419C_5A94FA5D3CA1.text = MiEspacio UMNG
+Label_0E9CEE5D_36F3_E64E_419C_5A94FA5D3CA1_mobile.text = MiEspacio UMNG
+Label_0C5F23A8_3BA0_A6FF_419F_468451E37918.text = Recorridos  UMNG
+Label_0C5F23A8_3BA0_A6FF_419F_468451E37918_mobile.text = Recorridos  UMNG
+Label_0C5F13A8_3BA0_A6FF_41BD_E3D21CFCE151_mobile.text = Scale UP
+Label_9DB258DC_82A3_4630_4180_4254B15D2C58.text = Scale Up
+Label_0C5F13A8_3BA0_A6FF_41BD_E3D21CFCE151.text = Scale Up
+Label_9E0E9C17_82AD_7E30_41D1_F38E6F9A6994.text = •                                •  
+
+### Multiline Text
+HTMLText_78637422_CD94_7761_4131_75A7897AF91C.html = <div style="text-align:left; color:#000; "><DIV STYLE="line-height:100%;text-align:left;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="display:inline-block; letter-spacing:1px; white-space:pre-wrap;color:#f6bb00;font-size:12px;"><B>CÓMO LLEGAR</B></SPAN></SPAN></DIV><DIV STYLE="line-height:100%;text-align:left;font-size:50px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#041021;font-size:50px;">Bloque A</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:8px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+HTMLText_04BADB5E_1DF7_281F_41B3_1B7833D5FD4C.html = <div style="text-align:left; color:#000; "><DIV STYLE="line-height:100%;text-align:left;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="display:inline-block; letter-spacing:1px; white-space:pre-wrap;color:#f6bb00;font-size:12px;"><B>MiEspacio UMNG</B></SPAN></SPAN></DIV><DIV STYLE="line-height:100%;text-align:left;font-size:50px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#041021;font-size:50px;">Reglas del espacio</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:8px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+HTMLText_0DCF953C_1D6D_830B_417C_51327F99FF83.html = <div style="text-align:left; color:#000; "><DIV STYLE="line-height:100%;text-align:left;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="display:inline-block; letter-spacing:1px; white-space:pre-wrap;color:#f6bb00;font-size:12px;"><B>RESERVA DE ESPACIOS</B></SPAN></SPAN></DIV><DIV STYLE="line-height:100%;text-align:left;font-size:50px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#041021;font-size:50px;">¿Cómo reservar?</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:8px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+HTMLText_04BACB5E_1DF7_281F_41AB_724218C7EF87.html = <div style="text-align:left; color:#000; "><DIV STYLE="line-height:100%;text-align:left;font-size:30px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#001327;font-size:30px;">Presenta tu identificación institucional cuando sea requerida.</SPAN></SPAN></DIV></div>
+HTMLText_04BB3B5D_1DF7_281D_4196_CDC4F8060DBE.html = <div style="text-align:left; color:#000; "><DIV STYLE="line-height:100%;text-align:left;font-size:30px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#041021;font-size:30px;">Conserva las instalaciones limpias y en buen estado.</SPAN></SPAN></DIV></div>
+HTMLText_04BAAB5E_1DF7_281F_4154_17AB010F7552.html = <div style="text-align:left; color:#000; "><DIV STYLE="line-height:100%;text-align:left;font-size:30px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#041021;font-size:30px;">Respeta los Horarios y aforo definido para cada espacio.</SPAN></SPAN></DIV></div>
+HTMLText_78637422_CD94_7761_4131_75A7897AF91C_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="line-height:100%;text-align:left;font-size:6px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="display:inline-block; letter-spacing:0.5px; white-space:pre-wrap;color:#f6bb00;font-size:6px;"><B>CÓMO LLEGAR</B></SPAN></SPAN></DIV><DIV STYLE="line-height:100%;text-align:left;font-size:25px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#041021;font-size:25px;">Bloque A</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:6px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:6px;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:4px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:6px;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+HTMLText_04BADB5E_1DF7_281F_41B3_1B7833D5FD4C_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="line-height:100%;text-align:left;font-size:6px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="display:inline-block; letter-spacing:0.5px; white-space:pre-wrap;color:#f6bb00;font-size:6px;"><B>MiEspacio UMNG</B></SPAN></SPAN></DIV><DIV STYLE="line-height:100%;text-align:left;font-size:25px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#041021;font-size:25px;">Reglas del espacio</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:6px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:6px;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:4px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:6px;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+HTMLText_0DCF953C_1D6D_830B_417C_51327F99FF83_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="line-height:100%;text-align:left;font-size:6px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="display:inline-block; letter-spacing:0.5px; white-space:pre-wrap;color:#f6bb00;font-size:6px;"><B>RESERVA DE ESPACIOS</B></SPAN></SPAN></DIV><DIV STYLE="line-height:100%;text-align:left;font-size:25px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#041021;font-size:25px;">¿Cómo reservar?</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:6px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:6px;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:4px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:6px;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+HTMLText_04BACB5E_1DF7_281F_41AB_724218C7EF87_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="line-height:100%;text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#001327;font-size:15px;">Presenta tu identificación institucional cuando sea requerida.</SPAN></SPAN></DIV></div>
+HTMLText_04BB3B5D_1DF7_281D_4196_CDC4F8060DBE_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="line-height:100%;text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#041021;font-size:15px;">Conserva las instalaciones limpias y en buen estado.</SPAN></SPAN></DIV></div>
+HTMLText_04BAAB5E_1DF7_281F_4154_17AB010F7552_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="line-height:100%;text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#041021;font-size:15px;">Respeta los Horarios y aforo definido para cada espacio.</SPAN></SPAN></DIV></div>
+HTMLText_0C431DC8_1D6D_830B_419F_571340E13E91.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:30px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#041021;font-size:30px;">Confirma tu solicitud</SPAN></SPAN></DIV><DIV STYLE="line-height:169%;text-align:left;font-size:18px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#001327;font-size:18px;">Selecciona una fecha disponible y espera la confirmación.</SPAN></SPAN></DIV></div>
+HTMLText_0C052E20_1D6C_813B_41B4_8BF955A7DBF1.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:30px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#041021;font-size:30px;">Elige el Espacio</SPAN></SPAN></DIV><DIV STYLE="line-height:169%;text-align:left;font-size:18px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#001327;font-size:18px;">Identifica la instalación que necesitas y revisa su aforo </SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+HTMLText_0DB95B44_1D6D_877B_41AE_B63590C44AFE.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:30px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#041021;font-size:30px;">Ingresa a </SPAN><SPAN STYLE="color:#f3a22e;"><A TARGET="_blank" HREF="https://miespacio.umng.edu.co/" STYLE="text-decoration:none; color:inherit;"><SPAN STYLE="font-size:30px;"><U>MiEspacio</U></SPAN></A></SPAN></SPAN></DIV><DIV STYLE="line-height:169%;text-align:left;font-size:18px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#001327;font-size:18px;">Accede con tus credenciales institucionales </SPAN></SPAN></DIV></div>
+HTMLText_0C431DC8_1D6D_830B_419F_571340E13E91_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:12px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#041021;font-size:12px;">Confirma tu solicitud</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:9px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#001327;font-size:9px;">Selecciona una fecha disponible y espera la confirmación.</SPAN></SPAN></DIV></div>
+HTMLText_0C052E20_1D6C_813B_41B4_8BF955A7DBF1_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#041021;font-size:15px;">Elige el Espacio</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:9px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#001327;font-size:9px;">Identifica la instalación que necesitas y revisa su aforo </SPAN></SPAN></DIV><p STYLE="margin:0; line-height:6px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:6px;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:6px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:6px;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+HTMLText_0DB95B44_1D6D_877B_41AE_B63590C44AFE_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#041021;font-size:15px;">Ingresa a </SPAN><SPAN STYLE="color:#f3a22e;"><A TARGET="_blank" HREF="https://miespacio.umng.edu.co/" STYLE="text-decoration:none; color:inherit;"><SPAN STYLE="font-size:15px;"><U>MiEspacio</U></SPAN></A></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:9px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#001327;font-size:9px;">Accede con tus credenciales institucionales </SPAN></SPAN></DIV></div>
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Desarrollo Tecnologico Scale Ups
